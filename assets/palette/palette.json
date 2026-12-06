@@ -1,0 +1,101 @@
+{
+ "names": [
+  "navy",
+  "orange",
+  "plum",
+  "ochre",
+  "cyan",
+  "brick",
+  "violet",
+  "green"
+ ],
+ "background": {
+  "light": "#FFFFFF",
+  "dark": "#0B0E14"
+ },
+ "categorical": {
+  "light": [
+   "#1D4DA3",
+   "#BC5B02",
+   "#8E2B6B",
+   "#9F7102",
+   "#0397BF",
+   "#9A2A25",
+   "#693D9C",
+   "#016B1A"
+  ],
+  "dark": [
+   "#3F71CB",
+   "#D6722A",
+   "#AB4785",
+   "#BB8603",
+   "#049FC9",
+   "#B9473F",
+   "#8358B9",
+   "#288733"
+  ]
+ },
+ "sequential": {
+  "light": [
+   "#5287E2",
+   "#3C70C9",
+   "#2759B0",
+   "#104398",
+   "#002F7D",
+   "#00205B"
+  ],
+  "dark": [
+   "#3265BD",
+   "#497ED8",
+   "#6197F3",
+   "#84B1FF",
+   "#ADCCFF",
+   "#D6E6FF"
+  ]
+ },
+ "diverging": {
+  "light": [
+   "#00205B",
+   "#093D91",
+   "#2D60B7",
+   "#4F84DF",
+   "#E8E8E8",
+   "#E54250",
+   "#BA0C2F",
+   "#82011D",
+   "#4E000D"
+  ],
+  "dark": [
+   "#B8D2FF",
+   "#84B1FF",
+   "#5B90ED",
+   "#3E71CB",
+   "#353535",
+   "#CF2A3F",
+   "#F4505C",
+   "#FF898A",
+   "#FFBEBC"
+  ]
+ },
+ "ink": {
+  "light": {
+   "text": "#0B0E14",
+   "muted": "#545966",
+   "grid": "#E3E5EA",
+   "axis": "#9EA3AD"
+  },
+  "dark": {
+   "text": "#FFFFFF",
+   "muted": "#A6ACB8",
+   "grid": "#262B35",
+   "axis": "#4A505C"
+  }
+ },
+ "rules": {
+  "categorical": "assign slots in order, never cycle; more than 8 groups: fold the rest into 'Other'",
+  "all_pairs_cap": "scatter, bubble, map, small multiples: use the first 3 slots only",
+  "sequential": "low value first",
+  "diverging": "navy pole first; the neutral midpoint means zero"
+ },
+ "validator": "dataviz skill validate_palette.py; output in out/palette/validation.txt"
+}

@@ -1,0 +1,1021 @@
+{
+ "pages": {
+  "01-introduction": {
+   "title": "1. Introduction",
+   "file": "guide/01-introduction.md",
+   "hash": "6698f7f28f65480d"
+  },
+  "02-wordmark": {
+   "title": "2. Wordmark",
+   "file": "guide/02-wordmark.md",
+   "hash": "5a0ab0ddcf231f6f"
+  },
+  "03-logo": {
+   "title": "3. Logo duck and lockup",
+   "file": "guide/03-logo.md",
+   "hash": "41acfbbba59dcfdc"
+  },
+  "04-colour": {
+   "title": "4. Colour",
+   "file": "guide/04-colour.md",
+   "hash": "3de1532a8fe35511"
+  },
+  "05-typography": {
+   "title": "5. Typography",
+   "file": "guide/05-typography.md",
+   "hash": "2760ae92069317ee"
+  },
+  "06-layout": {
+   "title": "6. Layout",
+   "file": "guide/06-layout.md",
+   "hash": "0f1fafe6ec35f9d2"
+  },
+  "07-co-branding": {
+   "title": "7. Co-branding",
+   "file": "guide/07-co-branding.md",
+   "hash": "59a169fdc84cd81c"
+  },
+  "08-mascot": {
+   "title": "8. Mascot",
+   "file": "guide/08-mascot.md",
+   "hash": "51678db03cf41f7f"
+  },
+  "09-name-and-voice": {
+   "title": "9. Name and voice",
+   "file": "guide/09-name-and-voice.md",
+   "hash": "ce5b988bbecdb49c"
+  },
+  "10-downloads": {
+   "title": "10. Downloads",
+   "file": "guide/10-downloads.md",
+   "hash": "955c8fa0005f8b10"
+  },
+  "11-applications": {
+   "title": "11. Applications",
+   "file": "guide/11-applications.md",
+   "hash": "d3068e5f3f69965e"
+  }
+ },
+ "assets": {
+  "applications": {
+   "assets/applications/cards.svg": {
+    "hash": "ae881056561dff86"
+   },
+   "assets/applications/cv.svg": {
+    "hash": "958810f3e00b5d01"
+   },
+   "assets/applications/email.svg": {
+    "hash": "40311500df8faff4"
+   },
+   "assets/applications/github.svg": {
+    "hash": "b8338193f054d8f0"
+   },
+   "assets/applications/slides.svg": {
+    "hash": "87796a92138e17df"
+   }
+  },
+  "cards": {
+   "assets/cards/back-navy-85x55.pdf": {},
+   "assets/cards/back-navy-85x55.svg": {
+    "hash": "652f83d98fae28c3"
+   },
+   "assets/cards/back-navy-90x55.pdf": {},
+   "assets/cards/back-navy-90x55.svg": {
+    "hash": "00f1e6fd2dc799b7"
+   },
+   "assets/cards/front-85x55.pdf": {},
+   "assets/cards/front-85x55.svg": {
+    "hash": "e96c422d2eb42d29"
+   },
+   "assets/cards/front-90x55.pdf": {},
+   "assets/cards/front-90x55.svg": {
+    "hash": "c0a89e1fa05e19a6"
+   }
+  },
+  "guide": {
+   "assets/guide/colour-cards.svg": {
+    "hash": "041b471bd732843f"
+   },
+   "assets/guide/misuse-colour-navy-on-dark.svg": {
+    "hash": "f2b4111273dc0a4b"
+   },
+   "assets/guide/misuse-colour-navy-on-red.svg": {
+    "hash": "7c1f7bd3704a07ce"
+   },
+   "assets/guide/misuse-colour-red-ink.svg": {
+    "hash": "075f6d657fc95d30"
+   },
+   "assets/guide/misuse-colour-white-on-yellow.svg": {
+    "hash": "e5d3c8d85ec4bd8d"
+   },
+   "assets/guide/misuse-colour-yellow-text.svg": {
+    "hash": "5cb3115faba5c957"
+   },
+   "assets/guide/misuse-lockup-colour.svg": {
+    "hash": "1b488adaa66f8e94"
+   },
+   "assets/guide/misuse-lockup-mascot.svg": {
+    "hash": "bc59624d775fa8d1"
+   },
+   "assets/guide/misuse-lockup-monogram.svg": {
+    "hash": "9749c487980b63bf"
+   },
+   "assets/guide/misuse-lockup-order.svg": {
+    "hash": "6798cfd517003709"
+   },
+   "assets/guide/misuse-lockup-size.svg": {
+    "hash": "96ad6b66edd37b85"
+   },
+   "assets/guide/misuse-mascot-beside.svg": {
+    "hash": "55c46321ccbdbbae"
+   },
+   "assets/guide/misuse-mascot-cv.svg": {
+    "hash": "78357a49bbfe0dc1"
+   },
+   "assets/guide/misuse-mascot-institution.svg": {
+    "hash": "aafcc15f04e80402"
+   },
+   "assets/guide/misuse-type-caps.svg": {
+    "hash": "8e65ab009ec0c177"
+   },
+   "assets/guide/misuse-type-grey.svg": {
+    "hash": "a55551ebc46b3bd6"
+   },
+   "assets/guide/misuse-type-serif.svg": {
+    "hash": "3a161b27d02e7e1c"
+   },
+   "assets/guide/misuse-type-tight.svg": {
+    "hash": "f57a6c5def3fda5f"
+   }
+  },
+  "lockup": {
+   "assets/lockup/pdf/lockup-single-hollow-black.pdf": {},
+   "assets/lockup/pdf/lockup-single-hollow-navy.pdf": {},
+   "assets/lockup/pdf/lockup-single-mono-black.pdf": {},
+   "assets/lockup/pdf/lockup-single-navy.pdf": {},
+   "assets/lockup/pdf/lockup-stacked-hollow-black.pdf": {},
+   "assets/lockup/pdf/lockup-stacked-hollow-navy.pdf": {},
+   "assets/lockup/pdf/lockup-stacked-mono-black.pdf": {},
+   "assets/lockup/pdf/lockup-stacked-navy.pdf": {},
+   "assets/lockup/png/lockup-single-navy-on-white-1024.png": {},
+   "assets/lockup/png/lockup-single-navy-on-white-2048.png": {},
+   "assets/lockup/png/lockup-single-white-on-navy-1024.png": {},
+   "assets/lockup/png/lockup-single-white-on-navy-2048.png": {},
+   "assets/lockup/png/lockup-stacked-navy-on-white-1024.png": {},
+   "assets/lockup/png/lockup-stacked-navy-on-white-2048.png": {},
+   "assets/lockup/png/lockup-stacked-white-on-navy-1024.png": {},
+   "assets/lockup/png/lockup-stacked-white-on-navy-2048.png": {},
+   "assets/lockup/svg/lockup-single-hollow-black-on-white.svg": {
+    "hash": "59e9d9b2e6ffe417"
+   },
+   "assets/lockup/svg/lockup-single-hollow-black.svg": {
+    "hash": "9ac757f58ee87e74"
+   },
+   "assets/lockup/svg/lockup-single-hollow-navy-on-white.svg": {
+    "hash": "5ea2318d962e2bdd"
+   },
+   "assets/lockup/svg/lockup-single-hollow-navy-on-yellow.svg": {
+    "hash": "5f6be8742fbb98a1"
+   },
+   "assets/lockup/svg/lockup-single-hollow-navy.svg": {
+    "hash": "8fd094dc54187783"
+   },
+   "assets/lockup/svg/lockup-single-hollow-thin-black-on-white.svg": {
+    "hash": "093e2a8c2f7dbbec"
+   },
+   "assets/lockup/svg/lockup-single-hollow-thin-black.svg": {
+    "hash": "af7544759d409898"
+   },
+   "assets/lockup/svg/lockup-single-hollow-thin-navy-on-white.svg": {
+    "hash": "f57e28ab63149293"
+   },
+   "assets/lockup/svg/lockup-single-hollow-thin-navy-on-yellow.svg": {
+    "hash": "b296fc3f008be980"
+   },
+   "assets/lockup/svg/lockup-single-hollow-thin-navy.svg": {
+    "hash": "3689cf39341f7657"
+   },
+   "assets/lockup/svg/lockup-single-hollow-thin-white-on-black.svg": {
+    "hash": "94ef790e59013994"
+   },
+   "assets/lockup/svg/lockup-single-hollow-thin-white-on-dark.svg": {
+    "hash": "2ab742e7d023f239"
+   },
+   "assets/lockup/svg/lockup-single-hollow-thin-white-on-navy.svg": {
+    "hash": "1c6b732c6f7f28ad"
+   },
+   "assets/lockup/svg/lockup-single-hollow-thin-white-on-red.svg": {
+    "hash": "5dac5c50bd136b9e"
+   },
+   "assets/lockup/svg/lockup-single-hollow-thin-white.svg": {
+    "hash": "32323ed88afddb3c"
+   },
+   "assets/lockup/svg/lockup-single-hollow-white-on-black.svg": {
+    "hash": "7a265bdcd47f9810"
+   },
+   "assets/lockup/svg/lockup-single-hollow-white-on-dark.svg": {
+    "hash": "58eafd054a018747"
+   },
+   "assets/lockup/svg/lockup-single-hollow-white-on-navy.svg": {
+    "hash": "43abb89fef6950e3"
+   },
+   "assets/lockup/svg/lockup-single-hollow-white-on-red.svg": {
+    "hash": "642bd6dd95dfdbcb"
+   },
+   "assets/lockup/svg/lockup-single-hollow-white.svg": {
+    "hash": "54bd8b6c75d95c30"
+   },
+   "assets/lockup/svg/lockup-single-mono-black-on-white.svg": {
+    "hash": "25a94b71ea1396c0"
+   },
+   "assets/lockup/svg/lockup-single-mono-black.svg": {
+    "hash": "2945075d7f2b3b8d"
+   },
+   "assets/lockup/svg/lockup-single-mono-navy-on-white.svg": {
+    "hash": "8cb4238d677e2891"
+   },
+   "assets/lockup/svg/lockup-single-mono-navy-on-yellow.svg": {
+    "hash": "d56be0925d981018"
+   },
+   "assets/lockup/svg/lockup-single-mono-navy.svg": {
+    "hash": "e5ab9294cd8a3c52"
+   },
+   "assets/lockup/svg/lockup-single-mono-white-on-black.svg": {
+    "hash": "801bfbc30d38db91"
+   },
+   "assets/lockup/svg/lockup-single-mono-white-on-dark.svg": {
+    "hash": "eca1ffe2f7445a2d"
+   },
+   "assets/lockup/svg/lockup-single-mono-white-on-navy.svg": {
+    "hash": "117a4f90e1f22291"
+   },
+   "assets/lockup/svg/lockup-single-mono-white-on-red.svg": {
+    "hash": "492170f056411c17"
+   },
+   "assets/lockup/svg/lockup-single-mono-white.svg": {
+    "hash": "dcf0dd825353f980"
+   },
+   "assets/lockup/svg/lockup-single-navy-on-white.svg": {
+    "hash": "746a3133b3aed82e"
+   },
+   "assets/lockup/svg/lockup-single-navy-on-yellow.svg": {
+    "hash": "d56be0925d981018"
+   },
+   "assets/lockup/svg/lockup-single-navy.svg": {
+    "hash": "9f7c605c8ea925e6"
+   },
+   "assets/lockup/svg/lockup-single-white-on-black.svg": {
+    "hash": "3135b0869466e5c6"
+   },
+   "assets/lockup/svg/lockup-single-white-on-dark.svg": {
+    "hash": "07dfcadd8917b3d3"
+   },
+   "assets/lockup/svg/lockup-single-white-on-navy.svg": {
+    "hash": "40046a40b2c2d6b6"
+   },
+   "assets/lockup/svg/lockup-single-white-on-red.svg": {
+    "hash": "68570a86efaf5792"
+   },
+   "assets/lockup/svg/lockup-single-white.svg": {
+    "hash": "d0dbccd1b3504499"
+   },
+   "assets/lockup/svg/lockup-stacked-hollow-black-on-white.svg": {
+    "hash": "1b4d4cbde4202f31"
+   },
+   "assets/lockup/svg/lockup-stacked-hollow-black.svg": {
+    "hash": "618fb73b92019ef0"
+   },
+   "assets/lockup/svg/lockup-stacked-hollow-navy-on-white.svg": {
+    "hash": "713900b8a6d7b6d9"
+   },
+   "assets/lockup/svg/lockup-stacked-hollow-navy-on-yellow.svg": {
+    "hash": "f76f3400b0c35864"
+   },
+   "assets/lockup/svg/lockup-stacked-hollow-navy.svg": {
+    "hash": "635a84263e961f4f"
+   },
+   "assets/lockup/svg/lockup-stacked-hollow-thin-black-on-white.svg": {
+    "hash": "6bd76d3858f67535"
+   },
+   "assets/lockup/svg/lockup-stacked-hollow-thin-black.svg": {
+    "hash": "ee1a9447a777c37d"
+   },
+   "assets/lockup/svg/lockup-stacked-hollow-thin-navy-on-white.svg": {
+    "hash": "169542d15812d8f3"
+   },
+   "assets/lockup/svg/lockup-stacked-hollow-thin-navy-on-yellow.svg": {
+    "hash": "f08362a550a9f051"
+   },
+   "assets/lockup/svg/lockup-stacked-hollow-thin-navy.svg": {
+    "hash": "edf96871e8c921d4"
+   },
+   "assets/lockup/svg/lockup-stacked-hollow-thin-white-on-black.svg": {
+    "hash": "32ca90b50ca0e44b"
+   },
+   "assets/lockup/svg/lockup-stacked-hollow-thin-white-on-dark.svg": {
+    "hash": "e95801c5648e1bbe"
+   },
+   "assets/lockup/svg/lockup-stacked-hollow-thin-white-on-navy.svg": {
+    "hash": "e775f2f7e982fca9"
+   },
+   "assets/lockup/svg/lockup-stacked-hollow-thin-white-on-red.svg": {
+    "hash": "0b53a385c0fbdf8f"
+   },
+   "assets/lockup/svg/lockup-stacked-hollow-thin-white.svg": {
+    "hash": "3c5c35ece8d08018"
+   },
+   "assets/lockup/svg/lockup-stacked-hollow-white-on-black.svg": {
+    "hash": "39a7caed9fb3e182"
+   },
+   "assets/lockup/svg/lockup-stacked-hollow-white-on-dark.svg": {
+    "hash": "7abde2498895f3ec"
+   },
+   "assets/lockup/svg/lockup-stacked-hollow-white-on-navy.svg": {
+    "hash": "8fb879213eddcaa2"
+   },
+   "assets/lockup/svg/lockup-stacked-hollow-white-on-red.svg": {
+    "hash": "6b9d3ed038c82f50"
+   },
+   "assets/lockup/svg/lockup-stacked-hollow-white.svg": {
+    "hash": "a5a9ec3e5fd79a31"
+   },
+   "assets/lockup/svg/lockup-stacked-mono-black-on-white.svg": {
+    "hash": "7d3f8b08ace9d0d6"
+   },
+   "assets/lockup/svg/lockup-stacked-mono-black.svg": {
+    "hash": "4bdf02d7af9c42c1"
+   },
+   "assets/lockup/svg/lockup-stacked-mono-navy-on-white.svg": {
+    "hash": "54794a28e38c3aab"
+   },
+   "assets/lockup/svg/lockup-stacked-mono-navy-on-yellow.svg": {
+    "hash": "ec259494df680682"
+   },
+   "assets/lockup/svg/lockup-stacked-mono-navy.svg": {
+    "hash": "cdbfd729fb7fdf8d"
+   },
+   "assets/lockup/svg/lockup-stacked-mono-white-on-black.svg": {
+    "hash": "458fdad82200f556"
+   },
+   "assets/lockup/svg/lockup-stacked-mono-white-on-dark.svg": {
+    "hash": "9c03937ff5ba355f"
+   },
+   "assets/lockup/svg/lockup-stacked-mono-white-on-navy.svg": {
+    "hash": "f754c71068ed19be"
+   },
+   "assets/lockup/svg/lockup-stacked-mono-white-on-red.svg": {
+    "hash": "58061b56bf4e6019"
+   },
+   "assets/lockup/svg/lockup-stacked-mono-white.svg": {
+    "hash": "06c7a7a4678eb8dd"
+   },
+   "assets/lockup/svg/lockup-stacked-navy-on-white.svg": {
+    "hash": "6d9f35eb3f0ecdfd"
+   },
+   "assets/lockup/svg/lockup-stacked-navy-on-yellow.svg": {
+    "hash": "ec259494df680682"
+   },
+   "assets/lockup/svg/lockup-stacked-navy.svg": {
+    "hash": "8506a790fb46ffde"
+   },
+   "assets/lockup/svg/lockup-stacked-white-on-black.svg": {
+    "hash": "8bf418c23cc1f48e"
+   },
+   "assets/lockup/svg/lockup-stacked-white-on-dark.svg": {
+    "hash": "98cc8eec98ab0cfa"
+   },
+   "assets/lockup/svg/lockup-stacked-white-on-navy.svg": {
+    "hash": "6d80ed76be54a0d8"
+   },
+   "assets/lockup/svg/lockup-stacked-white-on-red.svg": {
+    "hash": "f5d2930894a327a2"
+   },
+   "assets/lockup/svg/lockup-stacked-white.svg": {
+    "hash": "d928caaf2fe04f9f"
+   }
+  },
+  "logo": {
+   "assets/logo/favicon/apple-touch-icon.png": {},
+   "assets/logo/favicon/favicon.ico": {},
+   "assets/logo/favicon/favicon.svg": {
+    "hash": "74362ab0481ebb0e"
+   },
+   "assets/logo/favicon/icon-192.png": {},
+   "assets/logo/favicon/icon-512.png": {},
+   "assets/logo/favicon/site.webmanifest": {},
+   "assets/logo/guide/clear-space.svg": {
+    "hash": "6015a809b259ab8b"
+   },
+   "assets/logo/guide/cobrand.svg": {
+    "hash": "1782809a5e1ee64d"
+   },
+   "assets/logo/guide/colours.svg": {
+    "hash": "0176a2159f4b95db"
+   },
+   "assets/logo/guide/composition-card.svg": {
+    "hash": "5168a693c43ca8e2"
+   },
+   "assets/logo/guide/composition-letter.svg": {
+    "hash": "4aed8509b8d644f3"
+   },
+   "assets/logo/guide/composition-poster.svg": {
+    "hash": "2d56f1391bb26b15"
+   },
+   "assets/logo/guide/composition-slide.svg": {
+    "hash": "c84029082a5a678a"
+   },
+   "assets/logo/guide/composition-title.svg": {
+    "hash": "1f923fe596c671af"
+   },
+   "assets/logo/guide/hollow.svg": {
+    "hash": "d33aa583c804d45a"
+   },
+   "assets/logo/guide/misuse-beak.svg": {
+    "hash": "c151aa010c529c48"
+   },
+   "assets/logo/guide/misuse-busy.svg": {
+    "hash": "3c5d2ef71dc9d260"
+   },
+   "assets/logo/guide/misuse-outline.svg": {
+    "hash": "eacea88e84c26a30"
+   },
+   "assets/logo/guide/misuse-recolour.svg": {
+    "hash": "68baf3f6449a7d60"
+   },
+   "assets/logo/guide/misuse-rotate.svg": {
+    "hash": "0b99f9cac3bb4a36"
+   },
+   "assets/logo/guide/misuse-shadow.svg": {
+    "hash": "baf09d6f6cc9ead8"
+   },
+   "assets/logo/guide/misuse-small-hollow.svg": {
+    "hash": "6043aee7fbe60047"
+   },
+   "assets/logo/guide/misuse-stretch.svg": {
+    "hash": "c874e4c1e19897dc"
+   },
+   "assets/logo/guide/misuse-tile.svg": {
+    "hash": "b38ab26bfb0ec017"
+   },
+   "assets/logo/guide/small-sizes.svg": {
+    "hash": "9a2c3a0bb1870fc2"
+   },
+   "assets/logo/hex/hex-sticker.png": {},
+   "assets/logo/hex/hex-sticker.svg": {
+    "hash": "9f6193c3265d3f1c"
+   },
+   "assets/logo/pdf/duck-hollow-black.pdf": {},
+   "assets/logo/pdf/duck-hollow-navy.pdf": {},
+   "assets/logo/pdf/duck-mono-black.pdf": {},
+   "assets/logo/pdf/duck-mono-white.pdf": {},
+   "assets/logo/pdf/duck-navy.pdf": {},
+   "assets/logo/pdf/duck-white.pdf": {},
+   "assets/logo/svg/duck-hollow-black-on-white.svg": {
+    "hash": "9979775938af9444"
+   },
+   "assets/logo/svg/duck-hollow-black.svg": {
+    "hash": "52e1ff16281fc510"
+   },
+   "assets/logo/svg/duck-hollow-navy-on-white.svg": {
+    "hash": "6f46536cc18555a7"
+   },
+   "assets/logo/svg/duck-hollow-navy-on-yellow.svg": {
+    "hash": "52505c7800477457"
+   },
+   "assets/logo/svg/duck-hollow-navy.svg": {
+    "hash": "caea6289539878ee"
+   },
+   "assets/logo/svg/duck-hollow-thin-black-on-white.svg": {
+    "hash": "95ca0b46e0cb3c69"
+   },
+   "assets/logo/svg/duck-hollow-thin-black.svg": {
+    "hash": "51196076de622401"
+   },
+   "assets/logo/svg/duck-hollow-thin-navy-on-white.svg": {
+    "hash": "8c02a0686fc3fd48"
+   },
+   "assets/logo/svg/duck-hollow-thin-navy-on-yellow.svg": {
+    "hash": "a3625c172e3b1c81"
+   },
+   "assets/logo/svg/duck-hollow-thin-navy.svg": {
+    "hash": "48bafdf71373fcad"
+   },
+   "assets/logo/svg/duck-hollow-thin-white-on-black.svg": {
+    "hash": "482ccb80a94f613f"
+   },
+   "assets/logo/svg/duck-hollow-thin-white-on-dark.svg": {
+    "hash": "21c1a6d3db9e5dc0"
+   },
+   "assets/logo/svg/duck-hollow-thin-white-on-navy.svg": {
+    "hash": "0d5f0f5ecff87206"
+   },
+   "assets/logo/svg/duck-hollow-thin-white-on-red.svg": {
+    "hash": "f8dbff9c585c7570"
+   },
+   "assets/logo/svg/duck-hollow-thin-white.svg": {
+    "hash": "4b75c0c334aa1553"
+   },
+   "assets/logo/svg/duck-hollow-white-on-black.svg": {
+    "hash": "f405f2b1e12e50d9"
+   },
+   "assets/logo/svg/duck-hollow-white-on-dark.svg": {
+    "hash": "3c8330e20ef50e11"
+   },
+   "assets/logo/svg/duck-hollow-white-on-navy.svg": {
+    "hash": "bfef77f8081085c4"
+   },
+   "assets/logo/svg/duck-hollow-white-on-red.svg": {
+    "hash": "348c48c39f3d879c"
+   },
+   "assets/logo/svg/duck-hollow-white.svg": {
+    "hash": "b31b997aa8aae3d7"
+   },
+   "assets/logo/svg/duck-mono-black-on-white.svg": {
+    "hash": "78ed9eb412999b9b"
+   },
+   "assets/logo/svg/duck-mono-black.svg": {
+    "hash": "5c57649e57faaca8"
+   },
+   "assets/logo/svg/duck-mono-navy-on-white.svg": {
+    "hash": "761554f95131847e"
+   },
+   "assets/logo/svg/duck-mono-navy-on-yellow.svg": {
+    "hash": "b21cb9ed42c5dc32"
+   },
+   "assets/logo/svg/duck-mono-navy.svg": {
+    "hash": "94abea225b12c9da"
+   },
+   "assets/logo/svg/duck-mono-white-on-black.svg": {
+    "hash": "549da083dc583999"
+   },
+   "assets/logo/svg/duck-mono-white-on-dark.svg": {
+    "hash": "bd79ead59d5a97cb"
+   },
+   "assets/logo/svg/duck-mono-white-on-navy.svg": {
+    "hash": "aa96d34429f33f27"
+   },
+   "assets/logo/svg/duck-mono-white-on-red.svg": {
+    "hash": "cd76899d2b526fcc"
+   },
+   "assets/logo/svg/duck-mono-white.svg": {
+    "hash": "d986cb0bc2e6dcde"
+   },
+   "assets/logo/svg/duck-navy-on-white.svg": {
+    "hash": "078b6d7f90b9efe3"
+   },
+   "assets/logo/svg/duck-navy-on-yellow.svg": {
+    "hash": "b21cb9ed42c5dc32"
+   },
+   "assets/logo/svg/duck-navy.svg": {
+    "hash": "69785b1d37f405c7"
+   },
+   "assets/logo/svg/duck-white-on-black.svg": {
+    "hash": "ccc1bdf913523af7"
+   },
+   "assets/logo/svg/duck-white-on-dark.svg": {
+    "hash": "d1a5a6c7971e4409"
+   },
+   "assets/logo/svg/duck-white-on-navy.svg": {
+    "hash": "886eedfab1785a8c"
+   },
+   "assets/logo/svg/duck-white-on-red.svg": {
+    "hash": "821e1fcd20791c38"
+   },
+   "assets/logo/svg/duck-white.svg": {
+    "hash": "74757810259a1a15"
+   }
+  },
+  "mascot": {
+   "assets/mascot/svg/book.svg": {
+    "hash": "e81cd4f3e0ebd06e"
+   },
+   "assets/mascot/svg/coffee.svg": {
+    "hash": "b7afff593a0526ad"
+   },
+   "assets/mascot/svg/conference.svg": {
+    "hash": "179ab66773df6cf9"
+   },
+   "assets/mascot/svg/data-engineer.svg": {
+    "hash": "e1186c929ea86e6a"
+   },
+   "assets/mascot/svg/duck.svg": {
+    "hash": "7bd58d390d556302"
+   }
+  },
+  "palette": {
+   "assets/palette/ggplot2.R": {},
+   "assets/palette/htunteza-dark.mplstyle": {},
+   "assets/palette/htunteza.mplstyle": {},
+   "assets/palette/palette.json": {
+    "hash": "d15bd77457c20d3a"
+   },
+   "assets/palette/preview.png": {}
+  },
+  "templates": {
+   "assets/templates/beamer-example.pdf": {},
+   "assets/templates/letterhead.docx": {},
+   "assets/templates/letterhead.pdf": {},
+   "assets/templates/letterhead.svg": {
+    "hash": "89234ef3c92fdaad"
+   },
+   "assets/templates/poster-a0.pdf": {},
+   "assets/templates/slides-dark.pptx": {},
+   "assets/templates/slides-light.pptx": {}
+  },
+  "wordmark": {
+   "assets/wordmark/favicon/apple-touch-icon.png": {},
+   "assets/wordmark/favicon/favicon.ico": {},
+   "assets/wordmark/favicon/favicon.svg": {
+    "hash": "8fd16b92368fe9fc"
+   },
+   "assets/wordmark/favicon/icon-192.png": {},
+   "assets/wordmark/favicon/icon-512.png": {},
+   "assets/wordmark/favicon/site.webmanifest": {},
+   "assets/wordmark/guide/clear-space.svg": {
+    "hash": "1f7a91aeb4cc6d5d"
+   },
+   "assets/wordmark/guide/cobrand.svg": {
+    "hash": "f8c9857e13ffb90a"
+   },
+   "assets/wordmark/guide/composition-card.svg": {
+    "hash": "46222e44b0e0f98b"
+   },
+   "assets/wordmark/guide/composition-poster.svg": {
+    "hash": "0efd53ca0d39c169"
+   },
+   "assets/wordmark/guide/composition-slide.svg": {
+    "hash": "2bbcc23c4156e86b"
+   },
+   "assets/wordmark/guide/misuse-busy.svg": {
+    "hash": "d088cac2ac3c8bcf"
+   },
+   "assets/wordmark/guide/misuse-font.svg": {
+    "hash": "1d4b0f3a23d9aaa9"
+   },
+   "assets/wordmark/guide/misuse-join.svg": {
+    "hash": "192a721d3d038426"
+   },
+   "assets/wordmark/guide/misuse-outline.svg": {
+    "hash": "b44aafa2d237f9d9"
+   },
+   "assets/wordmark/guide/misuse-recolour.svg": {
+    "hash": "e78a2539fa26c3d0"
+   },
+   "assets/wordmark/guide/misuse-rotate.svg": {
+    "hash": "56df6927d3a97617"
+   },
+   "assets/wordmark/guide/misuse-shadow.svg": {
+    "hash": "16bfbea454600a2b"
+   },
+   "assets/wordmark/guide/misuse-stretch.svg": {
+    "hash": "358155fef972bd7e"
+   },
+   "assets/wordmark/pdf/monogram-black.pdf": {},
+   "assets/wordmark/pdf/monogram-hollow-black.pdf": {},
+   "assets/wordmark/pdf/monogram-hollow-navy.pdf": {},
+   "assets/wordmark/pdf/monogram-navy.pdf": {},
+   "assets/wordmark/pdf/single-black.pdf": {},
+   "assets/wordmark/pdf/single-hollow-black.pdf": {},
+   "assets/wordmark/pdf/single-hollow-navy.pdf": {},
+   "assets/wordmark/pdf/single-navy.pdf": {},
+   "assets/wordmark/pdf/stacked-black.pdf": {},
+   "assets/wordmark/pdf/stacked-hollow-black.pdf": {},
+   "assets/wordmark/pdf/stacked-hollow-navy.pdf": {},
+   "assets/wordmark/pdf/stacked-navy.pdf": {},
+   "assets/wordmark/svg/monogram-black-on-white.svg": {
+    "hash": "4f8c83a20c9b8dca"
+   },
+   "assets/wordmark/svg/monogram-black.svg": {
+    "hash": "ad8de2bb91fac446"
+   },
+   "assets/wordmark/svg/monogram-hollow-black-on-white.svg": {
+    "hash": "67dba7e1a1cf4d0a"
+   },
+   "assets/wordmark/svg/monogram-hollow-black.svg": {
+    "hash": "8f741c89d2149bd9"
+   },
+   "assets/wordmark/svg/monogram-hollow-navy-on-white.svg": {
+    "hash": "7bd8c75d72e4b613"
+   },
+   "assets/wordmark/svg/monogram-hollow-navy-on-yellow.svg": {
+    "hash": "f4c1c688e6e865c3"
+   },
+   "assets/wordmark/svg/monogram-hollow-navy.svg": {
+    "hash": "e5011eeb98ed0ea1"
+   },
+   "assets/wordmark/svg/monogram-hollow-thin-black-on-white.svg": {
+    "hash": "44d7b1c27e1cf70d"
+   },
+   "assets/wordmark/svg/monogram-hollow-thin-black.svg": {
+    "hash": "8c5c56f71c6e4c68"
+   },
+   "assets/wordmark/svg/monogram-hollow-thin-navy-on-white.svg": {
+    "hash": "05d5507858b07dfe"
+   },
+   "assets/wordmark/svg/monogram-hollow-thin-navy-on-yellow.svg": {
+    "hash": "3cf77c4238d56de6"
+   },
+   "assets/wordmark/svg/monogram-hollow-thin-navy.svg": {
+    "hash": "34091560ee96b5ce"
+   },
+   "assets/wordmark/svg/monogram-hollow-thin-white-on-black.svg": {
+    "hash": "5222c7cbf86daa47"
+   },
+   "assets/wordmark/svg/monogram-hollow-thin-white-on-dark.svg": {
+    "hash": "701c7f597e5962b4"
+   },
+   "assets/wordmark/svg/monogram-hollow-thin-white-on-navy.svg": {
+    "hash": "37c4c8d7b97c5e4e"
+   },
+   "assets/wordmark/svg/monogram-hollow-thin-white-on-red.svg": {
+    "hash": "5457e705f2b35c1c"
+   },
+   "assets/wordmark/svg/monogram-hollow-thin-white.svg": {
+    "hash": "537520390f2cdd1a"
+   },
+   "assets/wordmark/svg/monogram-hollow-white-on-black.svg": {
+    "hash": "519ecf0fd9588bfa"
+   },
+   "assets/wordmark/svg/monogram-hollow-white-on-dark.svg": {
+    "hash": "695a82af25bcd266"
+   },
+   "assets/wordmark/svg/monogram-hollow-white-on-navy.svg": {
+    "hash": "70f878deb1ada102"
+   },
+   "assets/wordmark/svg/monogram-hollow-white-on-red.svg": {
+    "hash": "f477bcce4294fa5d"
+   },
+   "assets/wordmark/svg/monogram-hollow-white.svg": {
+    "hash": "9fce5f7978942d23"
+   },
+   "assets/wordmark/svg/monogram-navy-on-white.svg": {
+    "hash": "bca734cfdc539a5b"
+   },
+   "assets/wordmark/svg/monogram-navy-on-yellow.svg": {
+    "hash": "b420bc16084f4b21"
+   },
+   "assets/wordmark/svg/monogram-navy.svg": {
+    "hash": "38004e37e9db035d"
+   },
+   "assets/wordmark/svg/monogram-white-on-black.svg": {
+    "hash": "621eb9f33a96eaf8"
+   },
+   "assets/wordmark/svg/monogram-white-on-dark.svg": {
+    "hash": "6d7d11ad2dbe934a"
+   },
+   "assets/wordmark/svg/monogram-white-on-navy.svg": {
+    "hash": "b7e3f969101d5c48"
+   },
+   "assets/wordmark/svg/monogram-white-on-red.svg": {
+    "hash": "7272c1fd8de6837e"
+   },
+   "assets/wordmark/svg/monogram-white.svg": {
+    "hash": "6c5709b919b37b05"
+   },
+   "assets/wordmark/svg/single-black-on-white.svg": {
+    "hash": "40346177d389cc30"
+   },
+   "assets/wordmark/svg/single-black.svg": {
+    "hash": "d42699e48946361f"
+   },
+   "assets/wordmark/svg/single-hollow-black-on-white.svg": {
+    "hash": "123c184ee58c0754"
+   },
+   "assets/wordmark/svg/single-hollow-black.svg": {
+    "hash": "ee788b373d36d1ed"
+   },
+   "assets/wordmark/svg/single-hollow-navy-on-white.svg": {
+    "hash": "93fd7887f0388f46"
+   },
+   "assets/wordmark/svg/single-hollow-navy-on-yellow.svg": {
+    "hash": "678755a25a3666e5"
+   },
+   "assets/wordmark/svg/single-hollow-navy.svg": {
+    "hash": "65e66a88e5a22292"
+   },
+   "assets/wordmark/svg/single-hollow-thin-black-on-white.svg": {
+    "hash": "9e170fc5c68ea802"
+   },
+   "assets/wordmark/svg/single-hollow-thin-black.svg": {
+    "hash": "3110b8ede35b521f"
+   },
+   "assets/wordmark/svg/single-hollow-thin-navy-on-white.svg": {
+    "hash": "1aa106e56ddca446"
+   },
+   "assets/wordmark/svg/single-hollow-thin-navy-on-yellow.svg": {
+    "hash": "e51a936206b23270"
+   },
+   "assets/wordmark/svg/single-hollow-thin-navy.svg": {
+    "hash": "1c83170c79474827"
+   },
+   "assets/wordmark/svg/single-hollow-thin-white-on-black.svg": {
+    "hash": "727fde41adc96147"
+   },
+   "assets/wordmark/svg/single-hollow-thin-white-on-dark.svg": {
+    "hash": "b49740abf1bda597"
+   },
+   "assets/wordmark/svg/single-hollow-thin-white-on-navy.svg": {
+    "hash": "c8fb1b1f6d15d4a8"
+   },
+   "assets/wordmark/svg/single-hollow-thin-white-on-red.svg": {
+    "hash": "867befec911038cf"
+   },
+   "assets/wordmark/svg/single-hollow-thin-white.svg": {
+    "hash": "67cf060940a1fb9d"
+   },
+   "assets/wordmark/svg/single-hollow-white-on-black.svg": {
+    "hash": "11b1632b751bf256"
+   },
+   "assets/wordmark/svg/single-hollow-white-on-dark.svg": {
+    "hash": "07058bd08246e379"
+   },
+   "assets/wordmark/svg/single-hollow-white-on-navy.svg": {
+    "hash": "c11740758566e761"
+   },
+   "assets/wordmark/svg/single-hollow-white-on-red.svg": {
+    "hash": "04a257b29affd5e5"
+   },
+   "assets/wordmark/svg/single-hollow-white.svg": {
+    "hash": "42b9664592cc1e6d"
+   },
+   "assets/wordmark/svg/single-navy-on-white.svg": {
+    "hash": "8444fd0987b4ab27"
+   },
+   "assets/wordmark/svg/single-navy-on-yellow.svg": {
+    "hash": "6651bfd9d82aa74c"
+   },
+   "assets/wordmark/svg/single-navy.svg": {
+    "hash": "51dcccfea9e02486"
+   },
+   "assets/wordmark/svg/single-white-on-black.svg": {
+    "hash": "a8cebfe008064fb2"
+   },
+   "assets/wordmark/svg/single-white-on-dark.svg": {
+    "hash": "a05315a9b319b52f"
+   },
+   "assets/wordmark/svg/single-white-on-navy.svg": {
+    "hash": "33a22ef335f7ddf9"
+   },
+   "assets/wordmark/svg/single-white-on-red.svg": {
+    "hash": "2401bfae71d8c23d"
+   },
+   "assets/wordmark/svg/single-white.svg": {
+    "hash": "89576cca8a4dd3f7"
+   },
+   "assets/wordmark/svg/stacked-black-on-white.svg": {
+    "hash": "678b8c6d16135b71"
+   },
+   "assets/wordmark/svg/stacked-black.svg": {
+    "hash": "cf3e422aae77b052"
+   },
+   "assets/wordmark/svg/stacked-hollow-black-on-white.svg": {
+    "hash": "e52dd4359aeb42b2"
+   },
+   "assets/wordmark/svg/stacked-hollow-black.svg": {
+    "hash": "8ba2a89ea03896e0"
+   },
+   "assets/wordmark/svg/stacked-hollow-navy-on-white.svg": {
+    "hash": "96190a966ff46c5c"
+   },
+   "assets/wordmark/svg/stacked-hollow-navy-on-yellow.svg": {
+    "hash": "e5d0e3387d890aa1"
+   },
+   "assets/wordmark/svg/stacked-hollow-navy.svg": {
+    "hash": "3988c10da05b5420"
+   },
+   "assets/wordmark/svg/stacked-hollow-thin-black-on-white.svg": {
+    "hash": "c1747a38998cfe08"
+   },
+   "assets/wordmark/svg/stacked-hollow-thin-black.svg": {
+    "hash": "a44073979a0fffef"
+   },
+   "assets/wordmark/svg/stacked-hollow-thin-navy-on-white.svg": {
+    "hash": "a7db1b34b4b6dfc2"
+   },
+   "assets/wordmark/svg/stacked-hollow-thin-navy-on-yellow.svg": {
+    "hash": "d4b18a445707cb94"
+   },
+   "assets/wordmark/svg/stacked-hollow-thin-navy.svg": {
+    "hash": "a7ea4b8e8e599f2f"
+   },
+   "assets/wordmark/svg/stacked-hollow-thin-white-on-black.svg": {
+    "hash": "ff65730e5f619c7e"
+   },
+   "assets/wordmark/svg/stacked-hollow-thin-white-on-dark.svg": {
+    "hash": "4c64b4e7f08fdbd8"
+   },
+   "assets/wordmark/svg/stacked-hollow-thin-white-on-navy.svg": {
+    "hash": "722703bbf88e44dc"
+   },
+   "assets/wordmark/svg/stacked-hollow-thin-white-on-red.svg": {
+    "hash": "8c36c429f37248d0"
+   },
+   "assets/wordmark/svg/stacked-hollow-thin-white.svg": {
+    "hash": "815a86ad77413bd4"
+   },
+   "assets/wordmark/svg/stacked-hollow-white-on-black.svg": {
+    "hash": "336c613e034929a1"
+   },
+   "assets/wordmark/svg/stacked-hollow-white-on-dark.svg": {
+    "hash": "bc4883de85078a5d"
+   },
+   "assets/wordmark/svg/stacked-hollow-white-on-navy.svg": {
+    "hash": "64d0fe3c197b8cfd"
+   },
+   "assets/wordmark/svg/stacked-hollow-white-on-red.svg": {
+    "hash": "07b6d2ed7a91cd30"
+   },
+   "assets/wordmark/svg/stacked-hollow-white.svg": {
+    "hash": "68a25d9a80dc769a"
+   },
+   "assets/wordmark/svg/stacked-navy-on-white.svg": {
+    "hash": "8600e47b9d446d47"
+   },
+   "assets/wordmark/svg/stacked-navy-on-yellow.svg": {
+    "hash": "451e43ce2c6f73df"
+   },
+   "assets/wordmark/svg/stacked-navy.svg": {
+    "hash": "737712e7aba017ed"
+   },
+   "assets/wordmark/svg/stacked-white-on-black.svg": {
+    "hash": "28264d79de432d26"
+   },
+   "assets/wordmark/svg/stacked-white-on-dark.svg": {
+    "hash": "de5d33f1c8c96299"
+   },
+   "assets/wordmark/svg/stacked-white-on-navy.svg": {
+    "hash": "c3c0c7d4e7b984aa"
+   },
+   "assets/wordmark/svg/stacked-white-on-red.svg": {
+    "hash": "4005f87eeeafc9ee"
+   },
+   "assets/wordmark/svg/stacked-white.svg": {
+    "hash": "183a8409e8e0a979"
+   },
+   "assets/wordmark/svg/tile-crop-dark.svg": {
+    "hash": "d61ceb1e53d4293e"
+   },
+   "assets/wordmark/svg/tile-crop-hollow-dark.svg": {
+    "hash": "e85120c1a1ff7637"
+   },
+   "assets/wordmark/svg/tile-crop-hollow-navy.svg": {
+    "hash": "fe76dd4cd3420e4c"
+   },
+   "assets/wordmark/svg/tile-crop-hollow-red.svg": {
+    "hash": "70ab90a58ddc7a0a"
+   },
+   "assets/wordmark/svg/tile-crop-hollow-yellow.svg": {
+    "hash": "cf6c1d6dac585b88"
+   },
+   "assets/wordmark/svg/tile-crop-navy.svg": {
+    "hash": "6a244e1ab4671da9"
+   },
+   "assets/wordmark/svg/tile-crop-red.svg": {
+    "hash": "6569aef27a96eb18"
+   },
+   "assets/wordmark/svg/tile-crop-yellow.svg": {
+    "hash": "a9be1f2364dbb4de"
+   },
+   "assets/wordmark/svg/tile-small-dark.svg": {
+    "hash": "94b645086320ea0d"
+   },
+   "assets/wordmark/svg/tile-small-navy.svg": {
+    "hash": "8fd16b92368fe9fc"
+   },
+   "assets/wordmark/svg/tile-small-red.svg": {
+    "hash": "fe80c64d051e0914"
+   },
+   "assets/wordmark/svg/tile-small-yellow.svg": {
+    "hash": "c7d4f8fe90086930"
+   },
+   "assets/wordmark/svg/tile-stacked-dark.svg": {
+    "hash": "85fa1653fc49d6a2"
+   },
+   "assets/wordmark/svg/tile-stacked-hollow-dark.svg": {
+    "hash": "18c0126a3321a7f5"
+   },
+   "assets/wordmark/svg/tile-stacked-hollow-navy.svg": {
+    "hash": "1b51d4b6be0a4430"
+   },
+   "assets/wordmark/svg/tile-stacked-hollow-red.svg": {
+    "hash": "73ecf6891b54757d"
+   },
+   "assets/wordmark/svg/tile-stacked-hollow-yellow.svg": {
+    "hash": "e784e21d1009da54"
+   },
+   "assets/wordmark/svg/tile-stacked-navy.svg": {
+    "hash": "c5b6e4a3d6484354"
+   },
+   "assets/wordmark/svg/tile-stacked-red.svg": {
+    "hash": "0a3afcb6506b2cf7"
+   },
+   "assets/wordmark/svg/tile-stacked-yellow.svg": {
+    "hash": "9fed5c5e75ec21ef"
+   }
+  }
+ },
+ "kit": {
+  "count": 363,
+  "hash": "5a8dac69eb685dfc"
+ }
+}
