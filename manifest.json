@@ -3,12 +3,12 @@
   "01-introduction": {
    "title": "1. Introduction",
    "file": "guide/01-introduction.md",
-   "hash": "6698f7f28f65480d"
+   "hash": "9f3451b5d43c275f"
   },
   "02-wordmark": {
    "title": "2. Wordmark",
    "file": "guide/02-wordmark.md",
-   "hash": "5a0ab0ddcf231f6f"
+   "hash": "8dde68a7de7088a6"
   },
   "03-logo": {
    "title": "3. Logo duck and lockup",
@@ -1016,6 +1016,6 @@
  },
  "kit": {
   "count": 363,
-  "hash": "5a8dac69eb685dfc"
+  "hash": "03c7c4714a90a4e2"
  }
 }

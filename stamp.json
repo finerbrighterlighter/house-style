@@ -1,7 +1,7 @@
 {
  "format": "stamp/1",
  "source": "house-style",
- "hash": "a9674b8ec3308a03",
+ "hash": "821fcc727af0a2e9",
  "count": 364,
  "items": {
   "README.md": "23a81c65daf75d14",
@@ -357,8 +357,8 @@
   "assets/wordmark/svg/tile-stacked-navy.svg": "c5b6e4a3d6484354",
   "assets/wordmark/svg/tile-stacked-red.svg": "0a3afcb6506b2cf7",
   "assets/wordmark/svg/tile-stacked-yellow.svg": "9fed5c5e75ec21ef",
-  "guide/01-introduction.md": "6698f7f28f65480d",
-  "guide/02-wordmark.md": "5a0ab0ddcf231f6f",
+  "guide/01-introduction.md": "9f3451b5d43c275f",
+  "guide/02-wordmark.md": "8dde68a7de7088a6",
   "guide/03-logo.md": "41acfbbba59dcfdc",
   "guide/04-colour.md": "3de1532a8fe35511",
   "guide/05-typography.md": "2760ae92069317ee",

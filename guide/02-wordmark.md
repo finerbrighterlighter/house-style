@@ -12,14 +12,30 @@ The wordmark is the lead mark of the professional tier.
 |---|---|---|
 | Single line | `single-navy.svg` | The main form: site header, card front, title slide, letterhead |
 | Stacked | `stacked-navy.svg` | Square or narrow spaces: avatar, poster corner |
-| Monogram (ht) | `monogram-navy.svg` | Small spaces, icons, watermarks |
-| Crop tile | `tile-crop-navy.svg` | Card back, slide corner. The tile edge cuts the letters. |
-| Small tile | `tile-small-navy.svg` | 32 px or less: favicon, app icon |
+| Crop tile | `tile-crop-navy.svg` | The follow-on graphic: card back, content-slide corner. The tile edge cuts the letters. See below. |
+| Monogram (ht) | `monogram-navy.svg` | Only below the wordmark minimum size. No standard use. |
+| Small tile | `tile-small-navy.svg` | Only below the wordmark minimum size. No standard use. |
 | Hollow | `single-hollow-navy.svg` | Large display only |
 
 | Single line | Stacked | Monogram |
 |---|---|---|
 | ![Single line](../assets/wordmark/svg/single-navy.svg) | ![Stacked](../assets/wordmark/svg/stacked-navy.svg) | ![Monogram](../assets/wordmark/svg/monogram-navy.svg) |
+
+## The ht crop tile: a follow-on graphic
+
+The logo duck is the only symbol. The ht crop tile is not a second symbol: it is a follow-on graphic.
+The lockup introduces Htun Teza first. The crop tile then continues on the next views.
+
+```
+card:   front = lockup  ──►  back = ht crop tile
+slides: title = lockup  ──►  content slides = ht crop tile in the corner
+```
+
+| Rule | Value |
+|---|---|
+| Order | Use the crop tile only after the lockup, on the same card or in the same deck |
+| Alone | Never use the crop tile as the first or the only mark |
+| Not for | Favicons, avatars, stickers or signatures. Use the logo duck there. |
 
 ## File names
 

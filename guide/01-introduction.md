@@ -55,12 +55,12 @@ flowchart TB
 |---|---|---|
 | CV, cover letter, letterhead | Lockup | Single line, top left |
 | Business card front | Lockup | Single line |
-| Business card back | Wordmark | Crop tile, white on navy |
-| Own slides (not an institution template) | Lockup, then wordmark | Stacked lockup on the title slide, wordmark crop tile on other slides |
+| Business card back | Wordmark crop tile (follow-on graphic) | White on navy |
+| Own slides (not an institution template) | Lockup, then the crop tile | Stacked lockup on the title slide, ht crop tile (follow-on graphic) on other slides |
 | Own poster | Lockup | Single line, top left |
 | Institution slides or poster | Institution logo | Wordmark optional, one colour, see chapter 7 |
 | Website header (htunteza.com) | Lockup | Single line |
-| Favicon, app icon | Logo duck or wordmark small tile | Pixel-drawn or small tile |
+| Favicon, app icon | Logo duck | Pixel-drawn files below 32 px |
 | Social or GitHub avatar | Logo duck | `duck-white` on navy |
 | Research software (PyPI, R) | Logo duck | Hex sticker |
 | Personal blog page, side-project README | Mascot | Any variant |
