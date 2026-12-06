@@ -13,7 +13,7 @@
   "03-logo": {
    "title": "3. Logo duck and lockup",
    "file": "guide/03-logo.md",
-   "hash": "41acfbbba59dcfdc"
+   "hash": "49b21fc4ada652e6"
   },
   "04-colour": {
    "title": "4. Colour",
@@ -62,7 +62,7 @@
     "hash": "ae881056561dff86"
    },
    "assets/applications/cv.svg": {
-    "hash": "958810f3e00b5d01"
+    "hash": "94fbdc6e737487d8"
    },
    "assets/applications/email.svg": {
     "hash": "40311500df8faff4"
@@ -1016,6 +1016,6 @@
  },
  "kit": {
   "count": 363,
-  "hash": "03c7c4714a90a4e2"
+  "hash": "6e7890423c6a551a"
  }
 }

@@ -43,7 +43,7 @@ def cv() -> str:
     px, py, pw, ph = 80, 40, 595, 842
     b = [sheet(px, py, pw, ph)]
     m = 50
-    b.append(mark(LK, px + m, py + m, w=170))
+    b.append(mark(LK, px + m, py + m, w=50 * pw / 210))  # 50 mm on A4 (chapters 6 and 11)
     b.append(text(px + pw - m, py + m + 12, "htunteza.com", 11, NAVY, anchor="end"))
     b.append(text(px + pw - m, py + m + 28, "ORCID 0000-0002-1076-9513", 11, GREY, anchor="end"))
     b.append(f'<rect x="{px + m}" y="{py + 110}" width="{pw - 2 * m}" height="2" fill="{NAVY}"/>')

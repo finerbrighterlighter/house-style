@@ -1,12 +1,12 @@
 {
  "format": "stamp/1",
  "source": "house-style",
- "hash": "821fcc727af0a2e9",
+ "hash": "087ed4a39c2845d3",
  "count": 364,
  "items": {
   "README.md": "23a81c65daf75d14",
   "assets/applications/cards.svg": "ae881056561dff86",
-  "assets/applications/cv.svg": "958810f3e00b5d01",
+  "assets/applications/cv.svg": "94fbdc6e737487d8",
   "assets/applications/email.svg": "40311500df8faff4",
   "assets/applications/github.svg": "b8338193f054d8f0",
   "assets/applications/slides.svg": "87796a92138e17df",
@@ -359,7 +359,7 @@
   "assets/wordmark/svg/tile-stacked-yellow.svg": "9fed5c5e75ec21ef",
   "guide/01-introduction.md": "9f3451b5d43c275f",
   "guide/02-wordmark.md": "8dde68a7de7088a6",
-  "guide/03-logo.md": "41acfbbba59dcfdc",
+  "guide/03-logo.md": "49b21fc4ada652e6",
   "guide/04-colour.md": "3de1532a8fe35511",
   "guide/05-typography.md": "2760ae92069317ee",
   "guide/06-layout.md": "0f1fafe6ec35f9d2",
