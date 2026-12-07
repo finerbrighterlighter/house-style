@@ -3,17 +3,17 @@
   "01-introduction": {
    "title": "1. Introduction",
    "file": "guide/01-introduction.md",
-   "hash": "9f3451b5d43c275f"
+   "hash": "926bc73d3b452bb8"
   },
   "02-wordmark": {
    "title": "2. Wordmark",
    "file": "guide/02-wordmark.md",
-   "hash": "8dde68a7de7088a6"
+   "hash": "35e1d7d143cf9c9e"
   },
   "03-logo": {
    "title": "3. Logo duck and lockup",
    "file": "guide/03-logo.md",
-   "hash": "49b21fc4ada652e6"
+   "hash": "4ae6acb8fe3ec57e"
   },
   "04-colour": {
    "title": "4. Colour",
@@ -23,7 +23,7 @@
   "05-typography": {
    "title": "5. Typography",
    "file": "guide/05-typography.md",
-   "hash": "2760ae92069317ee"
+   "hash": "cde672e652408f24"
   },
   "06-layout": {
    "title": "6. Layout",
@@ -38,7 +38,7 @@
   "08-mascot": {
    "title": "8. Mascot",
    "file": "guide/08-mascot.md",
-   "hash": "51678db03cf41f7f"
+   "hash": "121edc520451683d"
   },
   "09-name-and-voice": {
    "title": "9. Name and voice",
@@ -48,12 +48,12 @@
   "10-downloads": {
    "title": "10. Downloads",
    "file": "guide/10-downloads.md",
-   "hash": "955c8fa0005f8b10"
+   "hash": "5ac0fcde78c26cd5"
   },
   "11-applications": {
    "title": "11. Applications",
    "file": "guide/11-applications.md",
-   "hash": "d3068e5f3f69965e"
+   "hash": "44b7edac884c907f"
   }
  },
  "assets": {
@@ -586,6 +586,12 @@
    }
   },
   "mascot": {
+   "assets/mascot/favicon/android-chrome-192x192.png": {},
+   "assets/mascot/favicon/android-chrome-512x512.png": {},
+   "assets/mascot/favicon/apple-touch-icon.png": {},
+   "assets/mascot/favicon/favicon-16x16.png": {},
+   "assets/mascot/favicon/favicon-32x32.png": {},
+   "assets/mascot/favicon/favicon.ico": {},
    "assets/mascot/svg/book.svg": {
     "hash": "e81cd4f3e0ebd06e"
    },
@@ -1015,7 +1021,7 @@
   }
  },
  "kit": {
-  "count": 363,
-  "hash": "6e7890423c6a551a"
+  "count": 369,
+  "hash": "c6dca58409917c93"
  }
 }

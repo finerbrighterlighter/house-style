@@ -35,6 +35,7 @@ SOURCES = [
     ("duck_logo/out/hex", "assets/logo/hex", ["*"]),
     ("duck_mascot/out/svg", "assets/mascot/svg",
      ["duck.svg", "coffee.svg", "book.svg", "conference.svg", "data-engineer.svg"]),
+    ("duck_mascot/out/favicon", "assets/mascot/favicon", ["*"]),  # the personal favicon
 ]
 
 

@@ -10,7 +10,7 @@ The wordmark is the lead mark of the professional tier.
 
 | Form | File | Use |
 |---|---|---|
-| Single line | `single-navy.svg` | The main form: site header, card front, title slide, letterhead |
+| Single line | `single-navy.svg` | The main form: letterhead, title slide, and inside the single-line lockup (card front, top bar of the professional web pages) |
 | Stacked | `stacked-navy.svg` | Square or narrow spaces: avatar, poster corner |
 | Crop tile | `tile-crop-navy.svg` | The follow-on graphic: card back, content-slide corner. The tile edge cuts the letters. See below. |
 | Monogram (ht) | `monogram-navy.svg` | Only below the wordmark minimum size. No standard use. |
@@ -35,7 +35,7 @@ slides: title = lockup  ──►  content slides = ht crop tile in the corner
 |---|---|
 | Order | Use the crop tile only after the lockup, on the same card or in the same deck |
 | Alone | Never use the crop tile as the first or the only mark |
-| Not for | Favicons, avatars, stickers or signatures. Use the logo duck there. |
+| Not for | Favicons, avatars, stickers or signatures. Use the logo duck for avatars and stickers, and the lockup or the contact text for signatures. The favicon is the mascot, see [8. Mascot](08-mascot.md#named-exceptions). |
 
 ## File names
 
@@ -76,7 +76,7 @@ Below the single-line minimum, use the monogram or the small tile.
 | ![Outline](../assets/wordmark/guide/misuse-outline.svg) | Do not make your own outline. Use the hollow files. |
 | ![Shadow](../assets/wordmark/guide/misuse-shadow.svg) | Do not add a shadow, a glow or other effects. |
 | ![Recolour](../assets/wordmark/guide/misuse-recolour.svg) | Do not give letters different colours. The mark is always one colour. |
-| ![Font](../assets/wordmark/guide/misuse-font.svg) | Do not type the name in a font. Use the mark files. |
+| ![Font](../assets/wordmark/guide/misuse-font.svg) | Do not type the name in a font as a logo. Use the mark files. Contact text is the one allowance, see [5. Typography](05-typography.md#the-name-as-contact-text). |
 | ![Join](../assets/wordmark/guide/misuse-join.svg) | Do not change the ht join. |
 | ![Rotate](../assets/wordmark/guide/misuse-rotate.svg) | Do not rotate or slant the mark. |
 | ![Busy](../assets/wordmark/guide/misuse-busy.svg) | Do not put the mark on a busy photo. Use a file with a ground. |

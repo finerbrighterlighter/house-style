@@ -42,6 +42,7 @@ The card is for conferences and research collaborations.
 The duck on the front links the card to the avatar, the website and the email signature, so people can find the owner later.
 The ht on the back is cut from the same letters as the front, so the two sides read as one set.
 If the institution supplies official cards, use those for institution roles.
+The logo duck project also makes duck-only card fronts with the name as contact text. These are single-mark variants, see [5. Typography](05-typography.md#the-name-as-contact-text).
 
 ## Own talk
 
@@ -90,5 +91,6 @@ It sits beside professional facts, but no professional mark appears on the same 
 |---|---|
 | Name, role, links | Always as text, because many mail apps block images |
 | Lockup | Optional, under the text, 150 px wide. Use `lockup-single-navy-on-white-1024.png`. |
+| Duck-only variant | The logo duck next to the contact text, with the name in Atkinson Hyperlegible Next. See [5. Typography](05-typography.md#the-name-as-contact-text). |
 | Rule | A thin navy line at the left of the block |
 | Mascot | Never |

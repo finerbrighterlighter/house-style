@@ -8,7 +8,25 @@
 | All text | [Atkinson Hyperlegible Next](https://fonts.google.com/specimen/Atkinson+Hyperlegible+Next) | SIL OFL 1.1 | Verdana, then the system sans-serif |
 | LaTeX | Atkinson Hyperlegible Next (fontspec) | SIL OFL 1.1 | TeX Gyre Heros |
 
-Never type the name `htun teza` in a font to imitate the mark. Use the mark files.
+Never type the name `htun teza` in a font to imitate the mark. Never type the name as a logo. Use the mark files.
+Contact text is the one allowance. See the next section.
+
+## The name as contact text
+
+Contact text is the block of name, role and links on a card front or in an email signature.
+In contact text, you may type the name as plain text next to the logo duck.
+
+| Rule | Value |
+|---|---|
+| Where | Card fronts and email signatures only |
+| Mark | The logo duck. The typed name is text, not a mark. |
+| Typeface | Atkinson Hyperlegible Next, the text typeface |
+| Form | `Htun Teza`, as in running text |
+| Wordmark | The wordmark stays the mark. Do not imitate it: no Zen Maru Gothic, no lowercase `htun teza`, no ht join. |
+| With the lockup | On a card front with the lockup, do not type the name again. The lockup is the name. An email signature keeps the name as text, because many mail apps block images. |
+
+The duck-only card fronts and the duck-only email signature are single-mark variants.
+The main card front is the lockup, see [11. Applications](11-applications.md#business-card).
 
 ## Why Atkinson Hyperlegible Next
 

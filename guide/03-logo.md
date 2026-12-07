@@ -12,12 +12,14 @@ The logo duck is not the mascot. The mascot is the yellow isometric duck in [cha
 
 | Use | File |
 |---|---|
-| Favicon, app icon | `assets/logo/favicon/` |
 | Social and GitHub avatar | `duck-white-on-navy.svg` |
 | Research software sticker | `assets/logo/hex/hex-sticker.svg` |
 | With the wordmark | The lockup, see below |
 
 Do not use the logo duck alone as the only mark on a CV, a letter or an application. Use the wordmark there.
+
+The favicon is the mascot, not the logo duck: see [8. Mascot](08-mascot.md#named-exceptions).
+The logo duck favicon set in `assets/logo/favicon/` is a backup only.
 
 ## Styles
 
@@ -55,7 +57,7 @@ The clear space is 1 cell on every side. A cell is one square of the duck.
 | Hollow | 32 px | 5.5 mm |
 | Hollow thin | 48 px | 8.5 mm |
 
-Below 32 px, use the pixel-drawn favicon files, not a scaled SVG.
+Below 32 px, use pixel-drawn files, not a scaled SVG. The backup favicon set in `assets/logo/favicon/` has them.
 
 ## Lockup: duck and wordmark
 
@@ -66,7 +68,7 @@ Only the duck and the wordmark make a lockup. Never pair the ht monogram with th
 | Single line | Stacked |
 |---|---|
 | ![Single-line lockup](../assets/lockup/svg/lockup-single-navy.svg) | ![Stacked lockup](../assets/lockup/svg/lockup-stacked-navy.svg) |
-| `lockup-single-navy.svg`: wide spaces, letterhead, slides, site header | `lockup-stacked-navy.svg`: square spaces, poster corner, title slide |
+| `lockup-single-navy.svg`: wide spaces, letterhead, slides, top bar of the professional web pages | `lockup-stacked-navy.svg`: square spaces, poster corner, title slide |
 
 | Rule | Value |
 |---|---|
@@ -76,7 +78,7 @@ Only the duck and the wordmark make a lockup. Never pair the ht monogram with th
 | Gap | 0.3 × the wordmark height |
 | Colour | The duck cells take the wordmark colour. The beak stays yellow where it shows. |
 | Hollow | Hollow pairs only with hollow of the same line weight. |
-| Clear space | 1 x-height of the wordmark on every side |
+| Clear space | The larger of 1 x-height of the wordmark and 1 duck cell, on every side. In the lockup files, the x-height is the larger, so the clear space is 1 x-height. |
 
 | Lockup | Minimum on screen | Minimum in print |
 |---|---|---|

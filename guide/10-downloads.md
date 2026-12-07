@@ -7,12 +7,12 @@ assets/
 ├── wordmark/
 │   ├── svg/       every form, style and colour
 │   ├── pdf/       print files (navy, black)
-│   ├── favicon/   web icons and manifest
+│   ├── favicon/   backup web icons and manifest
 │   └── guide/     figures used in this guide
 ├── logo/
 │   ├── svg/       every style and colour
 │   ├── pdf/       print files
-│   ├── favicon/   web icons and manifest
+│   ├── favicon/   backup web icons and manifest (the site uses the mascot favicon)
 │   ├── hex/       research software sticker
 │   └── guide/     figures used in this guide
 ├── lockup/
@@ -22,7 +22,9 @@ assets/
 ├── guide/         colour cards and misuse figures of this guide
 ├── applications/  mockups of chapter 11
 ├── cards/       business card front (placeholder text) and back, 85 × 55 and 90 × 55 mm, with 3 mm bleed
-├── mascot/svg/    the master mascot and sample variants
+├── mascot/
+│   ├── svg/       the master mascot and sample variants
+│   └── favicon/   the favicon (ico and png sizes)
 ├── palette/       palette.json, Matplotlib styles, ggplot2 script
 └── templates/     slides, letterhead, poster
 ```
@@ -40,7 +42,7 @@ assets/
 | Wordmark for print | `assets/wordmark/pdf/single-navy.pdf` |
 | Wordmark next to an institution logo | `assets/wordmark/svg/single-black.svg` |
 | Avatar | `assets/logo/svg/duck-white-on-navy.svg` |
-| Favicon | `assets/logo/favicon/` |
+| Favicon | `assets/mascot/favicon/` (the logo duck set in `assets/logo/favicon/` is a backup) |
 | Software sticker | `assets/logo/hex/hex-sticker.svg` |
 
 ## Licences

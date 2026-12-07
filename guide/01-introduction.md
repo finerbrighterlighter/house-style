@@ -31,7 +31,7 @@ flowchart TB
     M["Mascot duck<br/>yellow, isometric"]
   end
   PRO --> A["CV · letters · cards · own talks<br/>posters · research software"]
-  PER --> B["htunteza.com personal pages<br/>side-project READMEs · wallpapers"]
+  PER --> B["htunteza.com personal pages · favicon<br/>side-project READMEs · wallpapers"]
 ```
 
 | Tier | Mark | Role | Chapter |
@@ -44,7 +44,7 @@ flowchart TB
 ## Principles
 
 1. **The name always shows.** On professional surfaces, use the lockup or the wordmark. The duck alone is only for icons, avatars and stickers.
-2. **Tiers do not mix.** The mascot never appears on a professional surface.
+2. **Tiers do not mix.** The mascot never appears on a professional surface. The owner named a small set of exceptions. Only these are allowed: see [8. Mascot](08-mascot.md#named-exceptions).
 3. **Institutions first.** On institution material, the institution identity leads. See [7. Co-branding](07-co-branding.md).
 4. **Use the files.** Never redraw, retype or recolour a mark. Take the files from [10. Downloads](10-downloads.md).
 5. **Legible first.** Every colour pair passes WCAG contrast, and the text font is chosen for legibility.
@@ -59,8 +59,9 @@ flowchart TB
 | Own slides (not an institution template) | Lockup, then the crop tile | Stacked lockup on the title slide, ht crop tile (follow-on graphic) on other slides |
 | Own poster | Lockup | Single line, top left |
 | Institution slides or poster | Institution logo | Wordmark optional, one colour, see chapter 7 |
-| Website header (htunteza.com) | Lockup | Single line |
-| Favicon, app icon | Logo duck | Pixel-drawn files below 32 px |
+| Website top bar, professional pages (htunteza.com `/works/`, work pages, `/cv/`) | Lockup | Single line |
+| Website top bar, all other pages | Mascot | The site top bar |
+| Favicon, app icon | Mascot | Files from the mascot kit, `assets/mascot/favicon/`. A named exception, see chapter 8. |
 | Social or GitHub avatar | Logo duck | `duck-white` on navy |
 | Research software (PyPI, R) | Logo duck | Hex sticker |
 | Personal blog page, side-project README | Mascot | Any variant |

@@ -46,7 +46,7 @@ It also holds the approved files for download.
 | Lockup (full signature) | Wordmark (short form) | Logo duck (symbol) | Mascot (personal) |
 |---|---|---|---|
 | <img src="assets/lockup/svg/lockup-stacked-navy.svg" width="160" alt="Lockup"> | <img src="assets/wordmark/svg/single-navy.svg" width="160" alt="Wordmark"> | <img src="assets/logo/svg/duck-navy.svg" width="70" alt="Logo duck"> | <img src="assets/mascot/svg/duck.svg" width="70" alt="Mascot duck"> |
-| CV, letters, cards, own slides and posters | Narrow spaces, next to institution logos | Favicon, avatar, software sticker | Personal pages, side-project READMEs |
+| CV, letters, cards, own slides and posters | Narrow spaces, next to institution logos | Avatar, software sticker | Personal pages, side-project READMEs, site favicon |
 
 | Colour | Hex | Role |
 |---|---|---|
