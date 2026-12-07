@@ -30,20 +30,14 @@ The owner named these crossings of the tier rule. Do not add others without an o
 
 | Surface | What crosses | Why |
 |---|---|---|
-| Favicon and app icon of htunteza.com | The mascot is the favicon on every page, also on the professional pages. Files: `assets/mascot/favicon/`. | One icon for the whole site. The logo duck set in `assets/logo/favicon/` is a backup only. |
-| htunteza.com `/works/` and the work pages | The mascot appears on the same page as the lockup in the top bar. | The site is personal. These pages show professional work inside it. |
-| htunteza.com `/cv/` | The mascot appears in the page footer. The lockup is in the top bar. | Same as above. The printed CV stays mascot-free. |
+| Favicon and app icon of htunteza.com | The mascot is the favicon on every page. Files: `assets/mascot/favicon/`. | One icon for the whole site. The logo duck set in `assets/logo/favicon/` is a backup only. |
+| Pages of htunteza.com | The lockup is in the top bar of every page. The mascot appears in the page content and the page footer, never in the top bar. | The site is personal. The printed CV stays mascot-free. |
 | Share card of htunteza.com | The mascot appears next to the lockup on the link preview picture. | The share card stands for the whole site. |
 
 These exceptions apply to htunteza.com only.
 A printed CV, a letter, an application and any material with an institution logo never show the mascot.
 
-The site top bar follows the page type:
-
-| Pages | Top bar |
-|---|---|
-| `/works/`, the work pages, `/cv/` | The single-line lockup |
-| All other pages | The mascot top bar |
+The site top bar shows the single-line lockup on every page. On phones it shows the logo duck alone.
 
 ## Misuse
 

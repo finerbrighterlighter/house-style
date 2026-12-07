@@ -10,7 +10,7 @@ The wordmark is the lead mark of the professional tier.
 
 | Form | File | Use |
 |---|---|---|
-| Single line | `single-navy.svg` | The main form: letterhead, title slide, and inside the single-line lockup (card front, top bar of the professional web pages) |
+| Single line | `single-navy.svg` | The main form: letterhead, title slide, and inside the single-line lockup (card front, top bar of the website) |
 | Stacked | `stacked-navy.svg` | Square or narrow spaces: avatar, poster corner |
 | Crop tile | `tile-crop-navy.svg` | The follow-on graphic: card back, content-slide corner. The tile edge cuts the letters. See below. |
 | Monogram (ht) | `monogram-navy.svg` | Only below the wordmark minimum size. No standard use. |

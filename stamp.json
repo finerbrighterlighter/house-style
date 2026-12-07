@@ -1,7 +1,7 @@
 {
  "format": "stamp/1",
  "source": "house-style",
- "hash": "c6172e9af3ffd901",
+ "hash": "cfd49d2a4b5991b1",
  "count": 370,
  "items": {
   "README.md": "19e4020123915537",
@@ -363,14 +363,14 @@
   "assets/wordmark/svg/tile-stacked-navy.svg": "c5b6e4a3d6484354",
   "assets/wordmark/svg/tile-stacked-red.svg": "0a3afcb6506b2cf7",
   "assets/wordmark/svg/tile-stacked-yellow.svg": "9fed5c5e75ec21ef",
-  "guide/01-introduction.md": "926bc73d3b452bb8",
-  "guide/02-wordmark.md": "35e1d7d143cf9c9e",
-  "guide/03-logo.md": "4ae6acb8fe3ec57e",
+  "guide/01-introduction.md": "389b548054fcb0c4",
+  "guide/02-wordmark.md": "57fbde21af31bcc7",
+  "guide/03-logo.md": "a9f231d5e913e32a",
   "guide/04-colour.md": "3de1532a8fe35511",
   "guide/05-typography.md": "cde672e652408f24",
   "guide/06-layout.md": "0f1fafe6ec35f9d2",
   "guide/07-co-branding.md": "59a169fdc84cd81c",
-  "guide/08-mascot.md": "121edc520451683d",
+  "guide/08-mascot.md": "dbeeedf4710e5791",
   "guide/09-name-and-voice.md": "ce5b988bbecdb49c",
   "guide/10-downloads.md": "5ac0fcde78c26cd5",
   "guide/11-applications.md": "44b7edac884c907f"

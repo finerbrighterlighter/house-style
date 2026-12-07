@@ -59,8 +59,7 @@ flowchart TB
 | Own slides (not an institution template) | Lockup, then the crop tile | Stacked lockup on the title slide, ht crop tile (follow-on graphic) on other slides |
 | Own poster | Lockup | Single line, top left |
 | Institution slides or poster | Institution logo | Wordmark optional, one colour, see chapter 7 |
-| Website top bar, professional pages (htunteza.com `/works/`, work pages, `/cv/`) | Lockup | Single line |
-| Website top bar, all other pages | Mascot | The site top bar |
+| Website top bar, every page of htunteza.com | Lockup | Single line; on phones the logo duck alone |
 | Favicon, app icon | Mascot | Files from the mascot kit, `assets/mascot/favicon/`. A named exception, see chapter 8. |
 | Social or GitHub avatar | Logo duck | `duck-white` on navy |
 | Research software (PyPI, R) | Logo duck | Hex sticker |

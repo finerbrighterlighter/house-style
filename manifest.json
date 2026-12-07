@@ -3,17 +3,17 @@
   "01-introduction": {
    "title": "1. Introduction",
    "file": "guide/01-introduction.md",
-   "hash": "926bc73d3b452bb8"
+   "hash": "389b548054fcb0c4"
   },
   "02-wordmark": {
    "title": "2. Wordmark",
    "file": "guide/02-wordmark.md",
-   "hash": "35e1d7d143cf9c9e"
+   "hash": "57fbde21af31bcc7"
   },
   "03-logo": {
    "title": "3. Logo duck and lockup",
    "file": "guide/03-logo.md",
-   "hash": "4ae6acb8fe3ec57e"
+   "hash": "a9f231d5e913e32a"
   },
   "04-colour": {
    "title": "4. Colour",
@@ -38,7 +38,7 @@
   "08-mascot": {
    "title": "8. Mascot",
    "file": "guide/08-mascot.md",
-   "hash": "121edc520451683d"
+   "hash": "dbeeedf4710e5791"
   },
   "09-name-and-voice": {
    "title": "9. Name and voice",
@@ -1022,6 +1022,6 @@
  },
  "kit": {
   "count": 369,
-  "hash": "c6dca58409917c93"
+  "hash": "a07b0d6e8591e77c"
  }
 }

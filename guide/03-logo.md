@@ -68,7 +68,7 @@ Only the duck and the wordmark make a lockup. Never pair the ht monogram with th
 | Single line | Stacked |
 |---|---|
 | ![Single-line lockup](../assets/lockup/svg/lockup-single-navy.svg) | ![Stacked lockup](../assets/lockup/svg/lockup-stacked-navy.svg) |
-| `lockup-single-navy.svg`: wide spaces, letterhead, slides, top bar of the professional web pages | `lockup-stacked-navy.svg`: square spaces, poster corner, title slide |
+| `lockup-single-navy.svg`: wide spaces, letterhead, slides, top bar of the website | `lockup-stacked-navy.svg`: square spaces, poster corner, title slide |
 
 | Rule | Value |
 |---|---|
