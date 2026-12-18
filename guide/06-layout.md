@@ -28,7 +28,7 @@ The figures below come from the wordmark guide. Put the lockup in the place of t
 
 ## Controls on screens
 
-A control is a part of a screen that the user presses or types into: a button, a search field, a filter chip.
+A control is a part of a screen that the user selects or types into: a button, a search field, a filter chip.
 A control is raised. All other shapes are square and flat.
 
 | Property | Rule |
