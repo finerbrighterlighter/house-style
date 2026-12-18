@@ -26,6 +26,22 @@ The figures below come from the wordmark guide. Put the lockup in the place of t
 
 ![Card](../assets/wordmark/guide/composition-card.svg)
 
+## Controls on screens
+
+A control is a part of a screen that the user presses or types into: a button, a search field, a filter chip.
+A control is raised. All other shapes are square and flat.
+
+| Property | Rule |
+|---|---|
+| Corners | 4 px radius on controls and topic tags. Tiles, photos and blocks have square corners. |
+| Shadow | A hard shadow with no blur, 4 px below and to the left (3 px on chips). Only controls have a shadow. |
+| Shadow colour | The text colour of the ground: navy on white and yellow, pale navy `#CFDBF2` on navy and on the dark screen ground. |
+| On or pressed | The control moves into its shadow, and the shadow goes. |
+| Size | 40 px high or more; 44 px or more on touch screens. |
+| Space | 12 px or more between stacked controls, so that each shadow stays clear. |
+
+Exceptions: split-flap cells (rounded, with a soft shadow) and round dots.
+
 ## Templates
 
 | Template | File |

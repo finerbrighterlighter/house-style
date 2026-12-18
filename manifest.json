@@ -28,7 +28,7 @@
   "06-layout": {
    "title": "6. Layout",
    "file": "guide/06-layout.md",
-   "hash": "0f1fafe6ec35f9d2"
+   "hash": "d75e678395bc2bfb"
   },
   "07-co-branding": {
    "title": "7. Co-branding",
@@ -1022,6 +1022,6 @@
  },
  "kit": {
   "count": 369,
-  "hash": "23b6e215cafa2c3d"
+  "hash": "d954e60ebd25a7f9"
  }
 }
