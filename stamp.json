@@ -1,7 +1,7 @@
 {
  "format": "stamp/1",
  "source": "house-style",
- "hash": "34a1392f80d6c535",
+ "hash": "0a758c8ca209fb1a",
  "count": 370,
  "items": {
   "README.md": "19e4020123915537",
@@ -367,7 +367,7 @@
   "guide/02-wordmark.md": "57fbde21af31bcc7",
   "guide/03-logo.md": "a9f231d5e913e32a",
   "guide/04-colour.md": "3de1532a8fe35511",
-  "guide/05-typography.md": "6e2650260a6ab490",
+  "guide/05-typography.md": "19c529bd771362db",
   "guide/06-layout.md": "0f1fafe6ec35f9d2",
   "guide/07-co-branding.md": "59a169fdc84cd81c",
   "guide/08-mascot.md": "dbeeedf4710e5791",

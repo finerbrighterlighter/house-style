@@ -49,6 +49,7 @@ The model is the font page of the Braille Institute, the designer of Atkinson Hy
 | Space below a page title | 0.5 × the title size or more. A title of a card or a list item sits on its own meta line; put the space between the items. |
 | Body text on screens | 16 px or more on phones, 18 px or more on larger screens. Line height 1.4 or more. |
 | Small text on screens (meta, captions, footers) | 14 px or more. |
+| Alignment | Align text to the left, with a ragged right edge. Do not justify text. Do not use automatic hyphenation. |
 | Print | Each application sets its sizes. See [11. Applications](11-applications.md). |
 
 Each title and each block of text needs space.
