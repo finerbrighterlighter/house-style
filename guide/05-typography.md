@@ -8,6 +8,8 @@
 | All text | [Atkinson Hyperlegible Next](https://fonts.google.com/specimen/Atkinson+Hyperlegible+Next) | SIL OFL 1.1 | Verdana, then the system sans-serif |
 | LaTeX | Atkinson Hyperlegible Next (fontspec) | SIL OFL 1.1 | TeX Gyre Heros |
 
+Use the variable files ([wght], weights 200–800); never the static per-weight files.
+
 Never type the name `htun teza` in a font to imitate the mark. Never type the name as a logo. Use the mark files.
 Contact text is the one allowance. See the next section.
 
