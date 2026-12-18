@@ -23,7 +23,7 @@
   "05-typography": {
    "title": "5. Typography",
    "file": "guide/05-typography.md",
-   "hash": "cde672e652408f24"
+   "hash": "38a140d7c669553e"
   },
   "06-layout": {
    "title": "6. Layout",
@@ -1022,6 +1022,6 @@
  },
  "kit": {
   "count": 369,
-  "hash": "a07b0d6e8591e77c"
+  "hash": "8d3f185dea76bf60"
  }
 }

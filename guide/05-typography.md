@@ -34,6 +34,24 @@ The Braille Institute designed Atkinson Hyperlegible for low-vision readers.
 It gives clear, different shapes to I, l and 1, and to 0 and O.
 This matters in tables of codes, identifiers and numbers, which are common in research documents.
 
+## Calm type
+
+Text must look calm and have space around it.
+The model is the font page of the Braille Institute, the designer of Atkinson Hyperlegible.
+
+| Item | Rule |
+|---|---|
+| Weights | Use 400 for text and 700 for titles. Do not use a weight above 700. |
+| Letter spacing | Use the default spacing. Do not use negative letter spacing. |
+| Title line height | 1.15 for headings on pages and documents. 1.05 for titles inside a box of fixed size, because the box cannot grow. |
+| Space below a page title | 0.5 × the title size or more. A title of a card or a list item sits on its own meta line; put the space between the items. |
+| Body text on screens | 16 px or more on phones, 18 px or more on larger screens. Line height 1.4 or more. |
+| Small text on screens (meta, captions, footers) | 14 px or more. |
+| Print | Each application sets its sizes. See [11. Applications](11-applications.md). |
+
+Each title and each block of text needs space.
+If a box is too full, show less content. Do not make the type tighter or smaller.
+
 ## Web
 
 ```css
