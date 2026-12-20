@@ -1,7 +1,7 @@
 {
  "format": "stamp/1",
  "source": "house-style",
- "hash": "5362047b4fbdd6f6",
+ "hash": "119e5e65fb2a3e29",
  "count": 370,
  "items": {
   "README.md": "19e4020123915537",
@@ -377,7 +377,7 @@
  },
  "inputs": {
   "duck-mascot": {
-   "hash": "9d9546df2c90a5e5",
+   "hash": "e9eb81215cd43457",
    "from": "~/Sandbox/duck_mascot/out/stamp.json"
   }
  }
