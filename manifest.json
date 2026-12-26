@@ -18,7 +18,7 @@
   "04-colour": {
    "title": "4. Colour",
    "file": "guide/04-colour.md",
-   "hash": "3de1532a8fe35511"
+   "hash": "767f49115dbb3b8a"
   },
   "05-typography": {
    "title": "5. Typography",
@@ -28,7 +28,7 @@
   "06-layout": {
    "title": "6. Layout",
    "file": "guide/06-layout.md",
-   "hash": "b031a4288ba3693f"
+   "hash": "a260af09816e3927"
   },
   "07-co-branding": {
    "title": "7. Co-branding",
@@ -94,7 +94,7 @@
   },
   "guide": {
    "assets/guide/colour-cards.svg": {
-    "hash": "041b471bd732843f"
+    "hash": "e8e6f968c84634d5"
    },
    "assets/guide/misuse-colour-navy-on-dark.svg": {
     "hash": "f2b4111273dc0a4b"
@@ -1022,6 +1022,6 @@
  },
  "kit": {
   "count": 369,
-  "hash": "56300d5a8aa75247"
+  "hash": "43b33d43df0c1bc7"
  }
 }

@@ -35,10 +35,19 @@ A control is raised. All other shapes are square and flat.
 |---|---|
 | Corners | 4 px radius on controls and topic tags. Tiles, photos and blocks have square corners. |
 | Shadow | A hard shadow with no blur, 4 px below and to the left (3 px on chips). Only controls have a shadow. |
-| Shadow colour | The text colour of the ground: navy on white and yellow, pale navy `#CFDBF2` on navy and on the dark screen ground. |
+| Shadow colour | Navy `#00205B` on a light page and on yellow. Pale navy `#BFD0F2` on navy and on a dark page. |
+| Main button | Yellow fill, navy text and a thin navy border. On a yellow block: navy fill and white text. Use one on each screen. |
+| Other button | The fill has the colour of the page. The border has the title colour. |
+| Control on a yellow block | White fill, navy text, border and shadow. On a dark page, use `#F2F5FA` for the fill. A dark fill hides the shadow. |
+| Delete button | The fill has the colour of the page. The text and the border have the error colour. |
+| Selected | Navy fill on light blocks, yellow fill on navy blocks. |
 | On or pressed | The control moves into its shadow, and the shadow goes. |
 | Size | 40 px high or more; 44 px or more on touch screens. |
-| Space | 12 px or more between stacked controls, so that each shadow stays clear. |
+| Space | 12 px or more between controls in both directions, so that each shadow stays clear. |
+| Focus | A 3 px navy ring with a yellow outer ring. On navy: a yellow ring. |
+| Phone | Do not fix a bar to the bottom of the screen. One floating button is permitted. |
+
+The colours for light and dark pages are in [4. Colour](04-colour.md#web-pages-in-light-and-dark).
 
 Exceptions: split-flap cells (rounded, with a soft shadow) and round dots.
 

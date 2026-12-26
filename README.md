@@ -32,7 +32,7 @@ It also holds the approved files for download.
 | [1. Introduction](guide/01-introduction.md) | Purpose, the two tiers, principles, which mark to use |
 | [2. Wordmark](guide/02-wordmark.md) | The lead mark: forms, clear space, sizes, misuse |
 | [3. Logo duck and lockup](guide/03-logo.md) | The symbol, and the duck + wordmark signature |
-| [4. Colour](guide/04-colour.md) | Palette, allowed pairs, chart palette |
+| [4. Colour](guide/04-colour.md) | Palette, allowed pairs, light and dark web pages, chart palette |
 | [5. Typography](guide/05-typography.md) | Typefaces, fallbacks, name forms |
 | [6. Layout](guide/06-layout.md) | Grid, placement by medium, templates |
 | [7. Co-branding](guide/07-co-branding.md) | Rules next to institution logos |

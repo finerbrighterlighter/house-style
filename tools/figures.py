@@ -22,7 +22,7 @@ COLOURS = [
     ("Navy", NAVY, "0, 32, 91", "100, 81, 0, 51", "281 C", "Mark colour", True),
     ("Red", RED, "186, 12, 47", "0, 100, 73, 22", "200 C", "Ground only", False),
     ("Yellow", YELLOW, "255, 220, 0", "3, 9, 93, 2", "none", "Ground, beak", False),
-    ("Dark", DARK, "11, 14, 20", "screen only", "none", "Screen ground", False),
+    ("Dark", DARK, "11, 14, 20", "screen only", "none", "Dark artwork", False),
     ("White", WHITE, "255, 255, 255", "0, 0, 0, 0", "none", "Mark on dark", False),
     ("Black", BLACK, "0, 0, 0", "0, 0, 0, 100", "none", "One-colour print", False),
 ]
